@@ -1,7 +1,7 @@
 <!-- Profile Header -->
 <p align="center">
   <img
-    src="assets/a_sleek_modern_developer_themed_github_banner_her.png"
+    src="assets/github-banner.png"
     alt="Biruk - Full-Stack Developer"
     width="100%"
   />
