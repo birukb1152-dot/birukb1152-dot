@@ -107,9 +107,9 @@ A modern movie discovery platform that helps users discover movies based on thei
 **Technologies:** React, Vite, JavaScript, Tailwind CSS, TMDB API.
 
 <p>
-  <a href="https://birukb1152-dot.github.io/mood-movie-finder/">
-    <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-  </a>
+ <a href="https://moodflix-ashy-pi.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+</a>
   <a href="https://github.com/birukb1152-dot/mood-movie-finder">
     <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
   </a>
