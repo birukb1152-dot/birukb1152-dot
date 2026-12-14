@@ -1,7 +1,4 @@
 <!-- Profile Header -->
-
-<h1 align="center">Hi, I'm Biruk 👋</h1>
-
 <p align="center">
   <img
     src="assets/a_sleek_modern_developer_themed_github_banner_her.png"
@@ -9,6 +6,8 @@
     width="100%"
   />
 </p>
+
+<h1 align="center">Hi, I'm Biruk 👋</h1>
 
 <br/>
 
