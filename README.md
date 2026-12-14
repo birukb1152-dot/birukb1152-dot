@@ -25,16 +25,16 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Developer passionate about designing and developing modern, practical, and user-friendly web applications.
+I'm a Full-Stack Developer focused on building modern, responsive, and user-friendly web applications.
 
-I enjoy transforming ideas into working software, solving problems through code, and continuously improving my development skills.
+I enjoy turning ideas into practical software solutions, exploring new technologies, and solving real-world problems through code.
 
-- 💻 Interested in full-stack web development.
-- 🚀 Building applications with React, Node.js, and Express.js.
-- 🗄️ Working with MongoDB, MySQL, and SQL.
-- 🎨 Interested in modern UI/UX and responsive web design.
-- 🌱 Continuously learning and exploring new technologies.
-- 🎯 Focused on building real-world software projects.
+- 🚀 Developing full-stack applications using React, Node.js, and Express.js.
+- 🎨 Building responsive interfaces with HTML, CSS, JavaScript, and Tailwind CSS.
+- 🗄️ Working with MongoDB, MySQL, and SQL databases.
+- 💡 Interested in software architecture, UI/UX, and application development.
+- 🌱 Continuously improving my skills through hands-on projects and learning.
+- 🎯 Focused on growing as a developer and creating meaningful software.
 
 ---
 
