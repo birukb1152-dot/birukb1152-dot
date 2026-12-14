@@ -2,6 +2,16 @@
 
 <h1 align="center">Hi, I'm Biruk 👋</h1>
 
+<p align="center">
+  <img
+    src="assets/a_sleek_modern_developer_themed_github_banner_her.png"
+    alt="Biruk - Full-Stack Developer"
+    width="100%"
+  />
+</p>
+
+<br/>
+
 <h3 align="center">Full-Stack Developer | Building Ideas Into Applications</h3>
 
 <p align="center">
