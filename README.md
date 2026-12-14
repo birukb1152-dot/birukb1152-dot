@@ -79,6 +79,21 @@ I enjoy turning ideas into practical software solutions, exploring new technolog
 
 ### 🎬 1. MoodFlix — Movie Discovery Platform
 
+### 📸 Project Preview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/birukb1152-dot/mood-movie-finder/main/screenshots/homepage.png" width="48%" alt="MoodFlix Homepage" />
+  <img src="https://raw.githubusercontent.com/birukb1152-dot/mood-movie-finder/main/screenshots/search.png" width="48%" alt="MoodFlix Search" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/birukb1152-dot/mood-movie-finder/main/screenshots/movie-details.png" width="48%" alt="MoodFlix Movie Details" />
+  <img src="https://raw.githubusercontent.com/birukb1152-dot/mood-movie-finder/main/screenshots/favorites.png" width="48%" alt="MoodFlix Favorites" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/birukb1152-dot/mood-movie-finder/main/screenshots/watched.png" width="70%" alt="MoodFlix Watched Movies" />
+</p>
 A modern movie discovery platform that helps users discover movies based on their moods.
 
 **Key Features**
